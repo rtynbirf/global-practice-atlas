@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/global-practice-atlas"><img src="banner.png" width="100%" alt="global-practice-atlas — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/global-practice-atlas@main/repo-muse.svg" width="100%" alt="Муза global-practice-atlas: мастерская КУЗНЯ ПОЛИМАТ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 50 | 11 | 101 | 2026-11-30 | 2 |
+| 50 | 10 | 102 | 2026-11-30 | 2 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# global-practice-atlas
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/global-practice-atlas"><img src="banner.png" width="100%" alt="global-practice-atlas — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # global-practice-atlas
 
