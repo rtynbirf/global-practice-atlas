@@ -1,7 +1,7 @@
 name: trend-sweep
 on:
   schedule:
-    - cron: '0 9 1 * *'   # ежемесячно, 1-го числа
+    - cron: "45 5 * * *" 1 * *'   # ежемесячно, 1-го числа
   workflow_dispatch:
 jobs:
   sweep:
