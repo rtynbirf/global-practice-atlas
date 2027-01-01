@@ -2,7 +2,7 @@
  "hologram": 1,
  "root": "05393409d291731dbd910eddfe4e16fec33ece40a1f7596a123db6d32aaa96de",
  "n": 95,
- "storage": 89,
+ "storage": 61,
  "r": 3,
  "self": {
   "name": "global-practice-atlas",
@@ -393,6 +393,18 @@
   }
  ],
  "flesh": [
+  {
+   "name": "karta",
+   "desc": "КАРТА ВСЕЛЕННОЙ rtynbirf: генерируется из живых данных API, ни одного выдуманного числа. СВЕРКА = CRITIC: расхождение карты с территорией ловится, а не прячется. Ритуалы: СВЕРКА / ВЫЖИВАНИЕ / НОЧЬ-БЕЗ",
+   "lang": "Python",
+   "cluster": ""
+  },
+  {
+   "name": "polymath-multiagent",
+   "desc": "🧠 Полимат = Мультиагент — параллельная оркестрация ИИ-агентов, где одно другое не исключает | Parallel multi-agent orchestration: skills complement, never exclude",
+   "lang": "Python",
+   "cluster": "SWARM"
+  },
   {
    "name": "revo",
    "desc": "REVO — автономный прототип метода Reve: layout → render",
